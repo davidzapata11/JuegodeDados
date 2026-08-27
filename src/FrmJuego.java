@@ -1,6 +1,5 @@
 import java.awt.Color;
 import java.awt.Font;
-
 import javax.swing.ImageIcon;
 import javax.swing.JButton;
 import javax.swing.JFrame;
@@ -63,12 +62,12 @@ public class FrmJuego extends JFrame {
         add(btnLanzar);
 
         //Eventos
-        btnIniciar.addActionListener(evento ->{
+        btnIniciar.addActionListener(evento -> {
             IniciarLanzamientos();
 
         });
 
-         btnLanzar.addActionListener(evento ->{
+        btnLanzar.addActionListener(evento -> {
             RealizarLanzamientos();
 
         });
