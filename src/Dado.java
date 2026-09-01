@@ -5,7 +5,7 @@ import javax.swing.JLabel;
 
 public class Dado {
 
-    private int numero;
+    private int numero; //encapsulamiento del valor, para ser generado al azar.
     private Random r = new Random();
 
     public void lanzar(){ //void método no devuelve nada
@@ -20,7 +20,7 @@ public class Dado {
 
     }
 
-    public int getNumero() { //getter en Java getCOSOENMAYUSCULAPRIMERALETRA
+    public int getNumero() { //getter en Java getCOSOENMAYUSCULAPRIMERALETRA, devuelve el valor de un atributo privado
         return numero;
     }
 
